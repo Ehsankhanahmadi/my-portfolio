@@ -3,7 +3,24 @@ import SectionHeading from "../ui/SectionHeading";
 
 const projects = [
   {
-    title: "Agent For All Application",
+    title: "AI samrt For All Application",
+    description:
+      "Please use a VPN to view this website. Are you looking for AI-powered chatbots to assist your business, streamline user journeys, boost website performance, and increase user retention? Do you want your visitors to interact with artificial intelligence and ultimately purchase your products? "Smart Search" makes this possible. This project is currently under development.",
+    stack: [
+      "FastAPI",
+      "AI Agent",
+      "Httpx",
+      "Nextjs",
+      "React",
+      "Typescript",
+      "cloudflare"
+    ],
+    type: "AI Agent Platform",
+    featured: true,
+    href: "https://ehsankhanahmadi.github.io/smart-search/"
+  },
+  {
+    title: "A Bot For All Application",
     description:
       "This project is currently under development and has not yet reached the production stage. It is a multi-platform microservices project designed for business bots, and the project's website will be unveiled soon.",
     stack: [
