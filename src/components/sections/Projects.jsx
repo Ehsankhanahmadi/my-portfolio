@@ -5,7 +5,7 @@ const projects = [
   {
     title: "AI samrt For All Application",
     description:
-      "Please use a VPN to view this website. Are you looking for AI-powered chatbots to assist your business, streamline user journeys, boost website performance, and increase user retention? Do you want your visitors to interact with artificial intelligence and ultimately purchase your products? "Smart Search" makes this possible. This project is currently under development.",
+      "Please use a VPN to view this website. Are you looking for AI-powered chatbots to assist your business, streamline user journeys, boost website performance, and increase user retention? Do you want your visitors to interact with artificial intelligence and ultimately purchase your products? Smart Search makes this possible. This project is currently under development.",
     stack: [
       "FastAPI",
       "AI Agent",
